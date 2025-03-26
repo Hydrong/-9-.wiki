@@ -29,19 +29,19 @@ git add .  # 모든 변경된 파일 스테이징
 git commit -m "커밋 메시지"  # 커밋 생성
 ```
 ## 브랜치
-`git branch`  # 현재 브랜치 확인
-`git branch` <브랜치명>  # 새 브랜치 생성
-`git switch` <브랜치명>  # 브랜치 이동
-`git merge` <브랜치명>  # 현재 브랜치에 다른 브랜치 병합
-`git rebase` <브랜치명>  # 커밋을 다른 브랜치 기반으로 재정렬
+`git branch`  # 현재 브랜치 확인<br>
+`git branch` <브랜치명>  # 새 브랜치 생성<br>
+`git switch` <브랜치명>  # 브랜치 이동<br>
+`git merge` <브랜치명>  # 현재 브랜치에 다른 브랜치 병합<br>
+`git rebase` <브랜치명>  # 커밋을 다른 브랜치 기반으로 재정렬<br>
 ## 원격 저장소 (Github 등)
-`git remote add origin <URL>`  # 원격 저장소 추가
-`git push -u origin main`  # 최초 푸시
-`git push`  # 이후 푸시 (최근 푸시 옵션으로 자동 설정됩니다.)
-`git pull`  # 원격 변경 사항 가져오기
-`git fetch`  # 원격 변경 사항 조회 (병합 X)
+`git remote add origin <URL>`  # 원격 저장소 추가<br>
+`git push -u origin main`  # 최초 푸시<br>
+`git push`  # 이후 푸시 (최근 푸시 옵션으로 자동 설정됩니다.)<br>
+`git pull`  # 원격 변경 사항 가져오기<br>
+`git fetch`  # 원격 변경 사항 조회 (병합 X)<br>
 
-`git reset --soft HEAD~1`  # 마지막 커밋 취소 (파일 유지)
-`git reset --hard HEAD~1`  # 마지막 커밋 삭제 (파일도 삭제)
-`git checkout` -- <파일명>  # 변경사항 취소
-`git revert` <커밋해시>  # 특정 커밋 되돌리기 (새 커밋 생성)
+`git reset --soft HEAD~1`  # 마지막 커밋 취소 (파일 유지)<br>
+`git reset --hard HEAD~1`  # 마지막 커밋 삭제 (파일도 삭제)<br>
+`git checkout` -- <파일명>  # 변경사항 취소<br>
+`git revert` <커밋해시>  # 특정 커밋 되돌리기 (새 커밋 생성)<br>
